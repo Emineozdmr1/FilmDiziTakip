@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* YATAY SCROLLBAR GİZLEME */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* Internet Explorer */
+  scrollbar-width: none;     /* Firefox */
+}
+
+.input-field {
+  @apply w-full mt-1 p-3 rounded-lg bg-white/10 border border-white/20 
+  text-white placeholder-gray-400 focus:ring-2 focus:ring-red-500 
+  outline-none transition;
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-fade-in {
+  animation: fade-in 1s ease-in-out;
+}

@@ -1,0 +1,414 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "save": "Save",
+    "cancel": "Cancel",
+    "send": "Send",
+    "back": "Go Back",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search movies...",
+    "empty_list": "Your list is empty",
+    "discover": "Start Discovering",
+    "vs": "VS"
+  },
+  "navbar": {
+    "home": "Home",
+    "movies": "Movies",
+    "series": "TV Series",
+    "profile": "My Profile",
+    "settings": "Settings",
+    "help": "Help Center",
+    "tickets": "My Tickets",
+    "logout": "Logout",
+    "light_mode": "Light Mode",
+    "dark_mode": "Dark Mode",
+    "account": "Account",
+    "stats": "Statistics",
+    "calendar": "Calendar"
+  },
+  "sidebar": {
+    "discover": "Discover",
+    "recommendations": "Recommendations",
+    "library": "My Library",
+    "favorites": "Favorites",
+    "watchlist": "Watchlist",
+    "watched": "Watch History",
+    "lists": "Collections",
+    "social": "Social & Fun",
+    "chat": "Messages",
+    "trivia": "Cinephile Test",
+    "leaderboard": "Leaderboard",
+    "support": "Support",
+    "last_watched": "Recently Watched"
+  },
+  "landing": {
+    "badge": "NEXT GEN SOCIAL CINEMA",
+    "hero_title_1": "Don't Think About",
+    "hero_title_2": "What to Watch.",
+    "hero_desc": "Follow friends, find movies matching your mood with AI, create lists, and join the cinephile world.",
+    "btn_start": "Get Started — Free",
+    "btn_login": "Already a Member",
+    "features": {
+      "social_title": "Social Discovery",
+      "social_desc": "What are your friends watching? How did they rate a movie? See everything in your feed.",
+      "ai_title": "AI Recommendations",
+      "ai_desc": "Get pinpoint movie suggestions based on your mood and taste. The algorithm knows you.",
+      "rank_title": "Cinephile Rank",
+      "rank_desc": "Earn points as you watch, climb the Leaderboard, and collect badges."
+    },
+    "cta_title": "Dive into the World of Cinema",
+    "cta_desc": "Join thousands of users, create your own collection.",
+    "cta_btn": "Join Us",
+    "free": "Free Membership",
+    "no_ads": "Ad-Free Experience",
+    "unlimited": "Unlimited Lists"
+  },
+  "lists": {
+    "title": "My Collections",
+    "create_new": "New List",
+    "create_title": "New Collection",
+    "create_desc": "Start creating your own cinema world.",
+    "name_label": "List Name",
+    "name_placeholder": "e.g. Marvel Universe",
+    "desc_label": "Description",
+    "desc_placeholder": "What is this list about?",
+    "public_label": "Share Publicly",
+    "public_desc": "Other users can see this list.",
+    "private_label": "Private List",
+    "create_btn": "Create",
+    "empty_title": "No lists yet",
+    "empty_desc": "Create a new list now to categorize your favorite movies!",
+    "delete_confirm": "Are you sure you want to delete this collection and all its contents?",
+    "remove_item_confirm": "You are about to remove this item from the collection.",
+    "edit_title": "Edit List",
+    "add_to_collection": "Add to Collection",
+    "select_list_desc": "Select the list you want to save this content to.",
+    "empty_collection": "This collection is empty yet.",
+    "back_to_lists": "Back to Collections",
+    "item_count": "Items",
+    "created_at": "Created"
+  },
+  "home": {
+    "discover_title": "Discover",
+    "feed_title": "Activity Feed",
+    "trending": "Trending Now",
+    "popular": "Popular Movies",
+    "upcoming": "Coming Soon",
+    "match": "Match",
+    "play": "Play Now",
+    "details": "Details",
+    "popular_series": "Popular TV Series",
+    "continue_watching": "Continue Watching"
+  },
+  "profile": {
+    "title": "Profile",
+    "edit_profile": "Edit Profile",
+    "change_password": "Change Password",
+    "stats": {
+      "favorite": "Favorites",
+      "watchlist": "Watchlist",
+      "watched": "Completed"
+    },
+    "details": {
+      "title": "Account Details",
+      "name": "Full Name",
+      "username": "Username",
+      "email": "Email",
+      "date": "Member Since"
+    },
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "username_label": "Username",
+    "email_label": "Email Address",
+    "edit_subtitle": "You can update your personal information here.",
+    "avatar_hint": "Click the icon to change profile photo.",
+    "update_success": "Profile updated successfully! ✨",
+    "private_account": "Private Account",
+    "private_desc": "Only your followers can see your profile."
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Customize your platform experience.",
+    "appearance": "Appearance",
+    "content": "Content Preferences",
+    "language": "App Language",
+    "theme": "Theme & Color",
+    "theme_desc": "This color selection affects ambient lights and buttons.",
+    "account": "Account",
+    "view_modes": {
+      "grid": "Grid",
+      "grid_desc": "Standard card view",
+      "list": "List",
+      "list_desc": "Detailed row view",
+      "wall": "Wall",
+      "wall_desc": "Posters only (Mini)"
+    },
+    "sort": {
+      "label": "Default Sorting",
+      "desc": "Automatically sort your lists by this.",
+      "newest": "Newest Added",
+      "rating": "IMDB Rating",
+      "alphabetical": "Alphabetical (A-Z)"
+    },
+    "adult": {
+      "label": "Adult Content (+18)",
+      "desc": "Hide inappropriate content."
+    },
+    "colors": {
+      "red": "Netflix Red",
+      "purple": "Neon Purple",
+      "blue": "Ocean Blue",
+      "yellow": "Gold Premium"
+    }
+  },
+  "footer": {
+    "rights": "All Rights Reserved.",
+    "tmdb": "This product uses the TMDB API but is not endorsed or certified by TMDB."
+  },
+  "movie": {
+    "runtime_min": "min",
+    "trailer": "Trailer",
+    "add_list": "Add to List",
+    "added_list": "In Watchlist",
+    "cast": "Cast",
+    "not_found": "Movie not found.",
+    "available_on": "Available On"
+  },
+  "favorites": {
+    "title": "My Favorite Collection",
+    "content_count": "{{count}} items",
+    "view_list": "List View",
+    "view_grid": "Grid View"
+  },
+  "auth": {
+    "old_password": "Old Password",
+    "new_password": "New Password",
+    "new_password_confirm": "Confirm New Password",
+    "password_mismatch": "New passwords do not match!",
+    "password_success": "Password updated successfully! 🔒",
+    "update_password": "Update Password",
+    "security": "Security",
+    "security_desc": "We recommend changing your password regularly for account security. A strong password should be at least 8 characters long.",
+    "change_password_desc": "Enter your current password to create a new one.",
+    "profile_back": "Back to Profile"
+  },
+  "help": {
+    "title": "How can we help?",
+    "subtitle": "Find answers about account settings, watchlists, and technical issues here.",
+    "search_placeholder": "Type a question... (e.g. forgot password)",
+    "faq_title": "Frequently Asked Questions",
+    "cards": {
+      "account_title": "Account & Profile",
+      "account_desc": "Profile editing, password, and membership settings.",
+      "content_title": "Content & Lists",
+      "content_desc": "Favorites, watch history, and recommendation system.",
+      "security_title": "Privacy & Security",
+      "security_desc": "Data security and account protection methods."
+    },
+    "faq": {
+      "q1": "How does the Watchlist work?",
+      "a1": "You can save movies you like or want to watch later by clicking the 'Add to List' button on the detail page.",
+      "q2": "How can I change my password?",
+      "a2": "Click on the profile icon at the top right, go to 'Settings', and update your password from the 'Security' tab.",
+      "q3": "How are movie recommendations determined?",
+      "a3": "The system analyzes movies you add to your 'Favorites' list and offers you the most suitable similar content using AI algorithms.",
+      "q4": "Can I change the app theme?",
+      "a4": "Yes! Go to the Settings page and choose from Red, Purple, Blue, or Gold themes under the 'Appearance' section."
+    },
+    "contact": {
+      "title": "Still stuck?",
+      "desc": "Don't worry, our support team is here 24/7. Leave us a message, and we'll get back to you shortly.",
+      "create_ticket": "Create Support Ticket",
+      "send_email": "Send Email"
+    }
+  },
+  "recommendations": {
+    "title": "Recommended for You",
+    "because": "Because you liked",
+    "liked": "",
+    "no_fav_desc": "Showing popular content because your favorites list is empty.",
+    "refresh": "Get New Recommendations",
+    "personalize_title": "Personalize Recommendations",
+    "personalize_desc": "Add movies you love to your 'Favorites' list to get better recommendations!"
+  },
+  "search": {
+    "title": "Results for:",
+    "loading": "Searching database...",
+    "no_result_title": "Sorry, no results found.",
+    "no_result_desc": "Check for typos or try a different keyword."
+  },
+  "ticket": {
+    "id": "Ticket ID",
+    "status_open": "Open",
+    "status_closed": "Closed",
+    "placeholder_closed": "This ticket is closed.",
+    "placeholder_reply": "Type a reply...",
+    "send_error": "Message could not be sent",
+    "new_ticket_title": "New Support Ticket",
+    "new_ticket_desc": "Describe your issue in detail, we'll solve it ASAP.",
+    "subject_label": "Subject",
+    "subject_placeholder": "e.g. Payment issue",
+    "message_label": "Your Message",
+    "message_placeholder": "You can write details here...",
+    "send_button": "Submit Ticket"
+  },
+  "surprise": {
+    "title": "What to Watch?",
+    "subtitle": "Indecisive? Select genre and rating, let us find the best for you.",
+    "genre_label": "Genre",
+    "rating_label": "Min Rating",
+    "select_genre": "Select Genre...",
+    "any_genre": "Any Genre",
+    "button_spin": "Spin the Wheel",
+    "finding": "Finding...",
+    "mode_discover": "Discover New",
+    "mode_watchlist": "Pick from Watchlist",
+    "type_label": "What are you looking for?",
+    "type_movie": "Movie 🎬",
+    "type_tv": "TV Series 📺",
+    "inspect": "Inspect",
+    "choosing": "Choosing...",
+    "surprise_me": "Surprise Me!",
+    "pick_from_list": "Pick from List!",
+    "empty_state_discover": "Try Your Luck",
+    "empty_state_list": "Pick from List",
+    "toast": {
+      "title": "Attention",
+      "login_required": "You must login to pick from your watchlist.",
+      "empty_watchlist": "No content of this type in your watchlist!",
+      "no_results": "No results found for these criteria! Try loosening the filters.",
+      "not_found": "Result not found!"
+    }
+  },
+  "reviews": {
+    "title": "Reviews & Ratings",
+    "no_reviews": "No reviews yet. Be the first to review!",
+    "write_review": "Write a review...",
+    "submit": "Submit",
+    "your_rating": "Your Rating:",
+    "login_to_review": "You must login to write a review.",
+    "delete_confirm": "Are you sure you want to delete this review?",
+    "edit": "Edit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete_confirm_btn": "Confirm Delete",
+    "edited": "(Edited)",
+    "spoiler_label": "Contains Spoiler!",
+    "spoiler_show": "Show Spoiler",
+    "spoiler_tag": "Spoiler"
+  },
+  "public_profile": {
+    "favorites_title": "Favorite Movies",
+    "reviews_title": "Recent Reviews",
+    "lists_title": "Collections",
+    "member_since": "Member since:",
+    "empty_fav": "No favorite movies yet.",
+    "empty_reviews": "No reviews written yet."
+  },
+  "follow_list": {
+    "followers": "Followers",
+    "following": "Following",
+    "remove": "Remove",
+    "unfollow": "Unfollow",
+    "empty_followers": "No followers yet.",
+    "empty_following": "Not following anyone."
+  },
+  "feed": {
+    "reviewed": "wrote a review",
+    "favorited": "added to favorites",
+    "watched": "watched"
+  },
+  "series": {
+    "seasons": "Seasons",
+    "episodes": "Episodes",
+    "season": "Season",
+    "episode": "Episode",
+    "aired": "Aired:",
+    "mark_watched": "Watched"
+  },
+ "stats": {
+    "title": "Stats Dashboard",
+    "desc": "Detailed analysis of your viewing habits. How much did you watch, what did you like?",
+    "total_time": "Total Watch Time",
+    "total_count": "Watched Content",
+    "fav_genre": "Favorite Genre",
+    "top_genres": "Top Genres",
+    "years_dist": "Distribution by Year",
+    "level": "Cinephile Level",
+    "guru_msg": "Congratulations! You are a true cinema guru. 🌟",
+    "keep_watching": "Keep watching, collect badges!",
+    "beginner": "Novice",
+    "master": "Master",
+    "top": "TOP",
+    "genre_quote": "You love {{genre}}, it seems your soul resonates with it!"
+  },
+  "calendar": {
+    "title": "Release Calendar",
+    "days_left": "days left",
+    "today": "Airing Today!",
+    "subtitle": "New episodes and release dates of what you follow.",
+    "empty_title": "No upcoming content found",
+    "empty_desc": "It seems there is no new content coming soon for the movies or series in your watchlist.",
+    "discover_btn": "Discover New Content",
+    "type_movie": "MOVIE",
+    "type_tv": "SERIES",
+    "season_episode": "Season {{season}} • Episode {{episode}}",
+    "release_date": "Release Date"
+  },
+  "trivia": {
+    "title": "CINEPHILE ARENA",
+    "subtitle": "Test your film knowledge, challenge friends or AI.",
+    "solo": "Single Player",
+    "practice": "PRACTICE",
+    "solo_desc": "Try to beat your own record.",
+    "multi": "Live Duel",
+    "live": "LIVE",
+    "multi_desc": "Compete with real-time opponents.",
+    "category": "Select Category",
+    "searching": "Searching for Opponent...",
+    "searching_desc": "Finding a worthy opponent for you.",
+    "you": "YOU",
+    "status": {
+      "waiting": "Waiting...",
+      "thinking": "Thinking...",
+      "correct": "Correct! ✅",
+      "wrong": "Wrong Answer ❌"
+    },
+    "win": "YOU WON! 🏆",
+    "lose": "YOU LOST 💀",
+    "draw": "DRAW! 🤝",
+    "game_over": "Game Over",
+    "score": "Score",
+    "play_again": "Play Again",
+    "single_mode_label": "Single Player Mode",
+    "categories": {
+      "action": "Action",
+      "scifi": "Sci-Fi",
+      "drama": "Drama",
+      "horror": "Horror"
+    }
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "desc": "The most active cinephiles and trivia champions are here!",
+    "rank": "Rank",
+    "score": "Points"
+  },
+  "chat": {
+    "title": "Messages",
+    "start_title": "Start Chat",
+    "start_desc": "Select a conversation or start messaging with a new friend.",
+    "search": "Search user...",
+    "type_message": "Type a message...",
+    "empty": "No messages yet."
+  },
+  "badges": {
+    "newbie": "Newbie",
+    "watcher": "Watcher",
+    "cinephile": "Cinephile",
+    "critic": "Critic",
+    "famous": "Famous"
+  }
+}

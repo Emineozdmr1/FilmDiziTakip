@@ -1,0 +1,396 @@
+{
+  "common": {
+    "loading": "Yükleniyor...",
+    "error": "Bir hata oluştu",
+    "save": "Kaydet",
+    "cancel": "Vazgeç",
+    "send": "Gönder",
+    "back": "Geri Dön",
+    "edit": "Düzenle",
+    "delete": "Sil",
+    "search": "Film ara...",
+    "empty_list": "Listeniz boş",
+    "discover": "Keşfetmeye Başla",
+    "vs": "VS"
+  },
+  "navbar": {
+    "home": "Ana Sayfa",
+    "movies": "Filmler",
+    "series": "Diziler",
+    "profile": "Profilim",
+    "settings": "Ayarlar",
+    "help": "Yardım Merkezi",
+    "tickets": "Destek Taleplerim",
+    "logout": "Çıkış Yap",
+    "light_mode": "Aydınlık Mod",
+    "dark_mode": "Karanlık Mod",
+    "account": "Hesap",
+    "stats": "İstatistikler",
+    "calendar": "Takvim"
+  },
+  "sidebar": {
+    "discover": "Keşfet",
+    "recommendations": "Öneriler",
+    "library": "Kütüphanem",
+    "favorites": "Favoriler",
+    "watchlist": "İzleme Listem",
+    "watched": "İzleme Geçmişi",
+    "lists": "Koleksiyonlar",
+    "social": "Sosyal & Eğlence",
+    "chat": "Mesajlar",
+    "trivia": "Sinefil Testi",
+    "leaderboard": "Liderlik Tablosu",
+    "support": "Destek",
+    "last_watched": "Son İzlenenler"
+  },
+  "landing": {
+    "badge": "YENİ NESİL SOSYAL SİNEMA",
+    "hero_title_1": "Ne İzlesem Diye",
+    "hero_title_2": "Düşünme.",
+    "hero_desc": "Arkadaşlarınla takipleş, yapay zeka ile ruh haline uygun filmi bul, listelerini oluştur ve sinefil dünyasına katıl.",
+    "btn_start": "Hemen Başla — Ücretsiz",
+    "btn_login": "Zaten Üyeyim",
+    "features": {
+      "social_title": "Sosyal Keşif",
+      "social_desc": "Arkadaşların ne izliyor? Hangi filme kaç puan verdiler? Akış ekranında her şeyi gör.",
+      "ai_title": "Yapay Zeka Önerileri",
+      "ai_desc": "Ruh haline ve zevkine göre nokta atışı film önerileri al. Algoritma seni tanıyor.",
+      "rank_title": "Sinefil Rütbesi",
+      "rank_desc": "İzledikçe puan kazan, Liderlik Tablosunda yüksel ve rozetleri topla."
+    },
+    "cta_title": "Sinema Dünyasına Dalış Yap",
+    "cta_desc": "Binlerce kullanıcı arasına katıl, kendi koleksiyonunu oluştur.",
+    "cta_btn": "Aramıza Katıl",
+    "free": "Ücretsiz Üyelik",
+    "no_ads": "Reklamsız Deneyim",
+    "unlimited": "Sınırsız Liste"
+  },
+  "lists": {
+    "title": "Koleksiyonlarım",
+    "create_new": "Yeni Liste",
+    "create_title": "Yeni Koleksiyon",
+    "create_desc": "Kendi sinema dünyanı yaratmaya başla.",
+    "name_label": "Liste Adı",
+    "name_placeholder": "Örn: Marvel Evreni",
+    "desc_label": "Açıklama",
+    "desc_placeholder": "Bu liste ne hakkında?",
+    "public_label": "Herkese Açık Paylaş",
+    "public_desc": "Diğer kullanıcılar bu listeyi görebilir.",
+    "private_label": "Gizli Liste",
+    "create_btn": "Oluştur",
+    "empty_title": "Henüz hiç listen yok",
+    "empty_desc": "Favori filmlerini kategorilere ayırmak için hemen yeni bir liste oluştur!",
+    "delete_confirm": "Bu koleksiyonu ve içindeki tüm içerikleri silmek istediğine emin misin?",
+    "remove_item_confirm": "Bu içeriği koleksiyondan çıkarmak üzeresin.",
+    "edit_title": "Listeyi Düzenle",
+    "add_to_collection": "Koleksiyona Ekle",
+    "select_list_desc": "İçeriği kaydetmek istediğin listeyi seç.",
+    "empty_collection": "Bu koleksiyon henüz boş.",
+    "back_to_lists": "Koleksiyonlara Dön",
+    "item_count": "İçerik",
+    "created_at": "Oluşturuldu"
+  },
+  "home": {
+    "discover_title": "Keşfet",
+    "feed_title": "Arkadaş Akışı",
+    "trending": "Günün Trendleri",
+    "popular": "Popüler Olanlar",
+    "upcoming": "Yakında Vizyonda",
+    "match": "Eşleşme",
+    "play": "Hemen İzle",
+    "details": "Detaylar",
+    "popular_series": "Popüler Diziler",
+    "continue_watching": "İzlemeye Devam Et"
+  },
+  "profile": {
+    "title": "Profil",
+    "edit_profile": "Profili Düzenle",
+    "change_password": "Şifre Değiştir",
+    "stats": {
+      "favorite": "Favori",
+      "watchlist": "İzlenecek",
+      "watched": "Bitirilen"
+    },
+    "details": {
+      "title": "Hesap Detayları",
+      "name": "Ad Soyad",
+      "username": "Kullanıcı Adı",
+      "email": "E-posta",
+      "date": "Üyelik Tarihi"
+    },
+    "first_name": "Ad",
+    "last_name": "Soyad",
+    "username_label": "Kullanıcı Adı",
+    "email_label": "E-posta Adresi",
+    "edit_subtitle": "Kişisel bilgilerini buradan güncelleyebilirsin.",
+    "avatar_hint": "Profil fotoğrafını değiştirmek için ikona tıkla.",
+    "update_success": "Profil başarıyla güncellendi! ✨",
+    "private_account": "Gizli Hesap",
+    "private_desc": "Profilini sadece seni takip edenler görebilir."
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "subtitle": "Platformu kendine göre düzenle.",
+    "appearance": "Görünüm",
+    "content": "İçerik Tercihleri",
+    "language": "Uygulama Dili",
+    "theme": "Tema & Renk",
+    "theme_desc": "Bu renk seçimi arka plan ışıklarını ve butonları etkiler.",
+    "account": "Hesap",
+    "view_modes": {
+      "grid": "Vitrin",
+      "grid_desc": "Standart kart görünümü",
+      "list": "Liste",
+      "list_desc": "Detaylı satır görünümü",
+      "wall": "Duvar",
+      "wall_desc": "Sadece posterler (Mini)"
+    },
+    "sort": {
+      "label": "Varsayılan Sıralama",
+      "desc": "Listelerini otomatik olarak buna göre sırala.",
+      "newest": "En Yeni Eklenen",
+      "rating": "IMDB Puanı",
+      "alphabetical": "Alfabetik (A-Z)"
+    },
+    "adult": {
+      "label": "Yetişkin İçerik (+18)",
+      "desc": "Uygunsuz içerikleri gizle."
+    },
+    "colors": {
+      "red": "Netflix Kırmızısı",
+      "purple": "Neon Mor",
+      "blue": "Okyanus Mavisi",
+      "yellow": "Gold Premium"
+    }
+  },
+  "footer": {
+    "rights": "Tüm Hakları Saklıdır.",
+    "tmdb": "Bu ürün TMDB API verilerini kullanır ancak TMDB tarafından onaylanmamıştır veya sertifikalandırılmamıştır."
+  },
+  "movie": {
+    "runtime_min": "dk",
+    "trailer": "Fragman",
+    "add_list": "Listeme Ekle",
+    "added_list": "Listemde",
+    "cast": "Oyuncular",
+    "not_found": "Film bulunamadı.",
+    "available_on": "Şurada İzle"
+  },
+  "favorites": {
+    "title": "Favori Koleksiyonum",
+    "content_count": "{{count}} içerik",
+    "view_list": "Liste Görünümü",
+    "view_grid": "Vitrin Görünümü"
+  },
+  "auth": {
+    "old_password": "Eski Şifre",
+    "new_password": "Yeni Şifre",
+    "new_password_confirm": "Yeni Şifre (Tekrar)",
+    "password_mismatch": "Yeni şifreler uyuşmuyor!",
+    "password_success": "Şifren başarıyla güncellendi! 🔒",
+    "update_password": "Şifreyi Güncelle",
+    "security": "Güvenlik",
+    "security_desc": "Hesabının güvenliği için şifreni düzenli olarak değiştirmeni öneririz. Güçlü bir şifre en az 8 karakter olmalı.",
+    "change_password_desc": "Mevcut şifreni girerek yenisini oluştur.",
+    "profile_back": "Profile Dön"
+  },
+  "help": {
+    "title": "Nasıl yardımcı olabiliriz?",
+    "subtitle": "Hesap ayarları, izleme listeleri ve teknik sorunlar hakkında aradığın cevaplar burada.",
+    "search_placeholder": "Bir soru yazın... (örn: şifremi unuttum)",
+    "faq_title": "Sık Sorulan Sorular",
+    "cards": {
+      "account_title": "Hesap & Profil",
+      "account_desc": "Profil düzenleme, şifre ve üyelik işlemleri.",
+      "content_title": "İçerik & Listeler",
+      "content_desc": "Favoriler, izleme geçmişi ve öneri sistemi.",
+      "security_title": "Gizlilik & Güvenlik",
+      "security_desc": "Veri güvenliği ve hesap koruma yöntemleri."
+    },
+    "faq": {
+      "q1": "İzleme Listesi (Watchlist) nasıl çalışır?",
+      "a1": "Beğendiğiniz veya daha sonra izlemek istediğiniz filmleri detay sayfasındaki 'Listeme Ekle' butonuna basarak kaydedebilirsiniz.",
+      "q2": "Hesap şifremi nasıl değiştirebilirim?",
+      "a2": "Sağ üstteki profil ikonuna tıklayın, 'Ayarlar' menüsüne gidin ve 'Güvenlik' sekmesinden şifrenizi güncelleyin.",
+      "q3": "Film önerileri neye göre belirleniyor?",
+      "a3": "Sistem, 'Favoriler' listenize eklediğiniz filmleri analiz eder ve yapay zeka algoritmalarıyla size en uygun benzer içerikleri sunar.",
+      "q4": "Uygulama temasını değiştirebilir miyim?",
+      "a4": "Evet! Ayarlar sayfasına giderek 'Görünüm' bölümünden Kırmızı, Mor, Mavi veya Gold temalarından birini seçebilirsiniz."
+    },
+    "contact": {
+      "title": "Hala sorunun çözülmedi mi?",
+      "desc": "Merak etmeyin, destek ekibimiz 7/24 yanınızda. Bize bir mesaj bırakın, en kısa sürede dönüş yapalım.",
+      "create_ticket": "Destek Talebi Oluştur",
+      "send_email": "E-posta Gönder"
+    }
+  },
+  "recommendations": {
+    "title": "Sana Özel Öneriler",
+    "because": "Çünkü",
+    "liked": "filmini beğendin",
+    "no_fav_desc": "Favori listen boş olduğu için popüler içerikleri gösteriyoruz.",
+    "refresh": "Farklı Öneriler Getir",
+    "personalize_title": "Önerilerini Kişiselleştir",
+    "personalize_desc": "Daha iyi öneriler almak için sevdiğin filmleri 'Favoriler' listene eklemeyi unutma!"
+  },
+  "search": {
+    "title": "Sonuçlar:",
+    "loading": "Veritabanı taranıyor...",
+    "no_result_title": "Maalesef bir şey bulamadık.",
+    "no_result_desc": "Yazımı kontrol et veya başka bir anahtar kelime dene."
+  },
+  "ticket": {
+    "id": "Talep No",
+    "status_open": "Açık",
+    "status_closed": "Kapalı",
+    "placeholder_closed": "Bu talep kapatılmıştır.",
+    "placeholder_reply": "Bir yanıt yaz...",
+    "send_error": "Mesaj gönderilemedi",
+    "new_ticket_title": "Yeni Destek Talebi",
+    "new_ticket_desc": "Sorununu detaylıca anlat, en kısa sürede çözelim.",
+    "subject_label": "Konu Başlığı",
+    "subject_placeholder": "Örn: Ödeme sorunu yaşıyorum",
+    "message_label": "Mesajın",
+    "message_placeholder": "Detayları buraya yazabilirsin...",
+    "send_button": "Talebi Gönder"
+  },
+  "surprise": {
+    "title": "Ne İzlesem?",
+    "subtitle": "Kararsız mı kaldın? Türü ve puanı seç, senin için en iyisini bulalım.",
+    "genre_label": "Film Türü",
+    "rating_label": "Minimum Puan",
+    "select_genre": "Tür Seçin...",
+    "any_genre": "Fark Etmez",
+    "button_spin": "Şansımı Dene",
+    "finding": "Aranıyor...",
+    "mode_discover": "Yeni Keşfet",
+    "mode_watchlist": "Listemden Seç",
+    "type_label": "Ne Arıyorsun?",
+    "type_movie": "Film 🎬",
+    "type_tv": "Dizi 📺",
+    "inspect": "İncele",
+    "choosing": "Seçiliyor...",
+    "surprise_me": "Beni Şaşırt!",
+    "pick_from_list": "Listemden Seç!",
+    "empty_state_discover": "Şansını Dene",
+    "empty_state_list": "Listenden Seç",
+    "toast": {
+      "title": "Dikkat",
+      "login_required": "Listenizden seçim yapmak için giriş yapmalısınız.",
+      "empty_watchlist": "İzleme listenizde bu türde hiç içerik yok!",
+      "no_results": "Bu kriterlere uygun hiç sonuç yok! Filtreleri biraz gevşet.",
+      "not_found": "Sonuç bulunamadı!"
+    }
+  },
+  "reviews": {
+    "title": "Yorumlar ve Değerlendirmeler",
+    "no_reviews": "Henüz yorum yapılmamış. İlk yorumu sen yap!",
+    "write_review": "Bir yorum yaz...",
+    "submit": "Gönder",
+    "your_rating": "Puanın:",
+    "login_to_review": "Yorum yapmak için giriş yapmalısın.",
+    "delete_confirm": "Bu yorumu silmek istediğine emin misin?",
+    "edit": "Düzenle",
+    "cancel": "İptal",
+    "save": "Kaydet",
+    "delete_confirm_btn": "Silmek İstiyorum",
+    "edited": "(Düzenlendi)",
+    "spoiler_label": "Spoiler İçeriyor!",
+    "spoiler_show": "Spoiler Göster",
+    "spoiler_tag": "Spoiler"
+  },
+  "public_profile": {
+    "favorites_title": "Favori Filmleri",
+    "reviews_title": "Son İncelemeleri",
+    "lists_title": "Koleksiyonlar",
+    "member_since": "Üyelik:",
+    "empty_fav": "Henüz favori filmi yok.",
+    "empty_reviews": "Henüz bir inceleme yazmamış."
+  },
+  "follow_list": {
+    "followers": "Takipçiler",
+    "following": "Takip Edilenler",
+    "remove": "Çıkar",
+    "unfollow": "Takipten Çık",
+    "empty_followers": "Henüz takipçi yok.",
+    "empty_following": "Kimseyi takip etmiyor."
+  },
+  "feed": {
+    "reviewed": "bir inceleme yazdı",
+    "favorited": "favorilerine ekledi",
+    "watched": "izledi"
+  },
+  "series": {
+    "seasons": "Sezonlar",
+    "episodes": "Bölümler",
+    "season": "Sezon",
+    "episode": "Bölüm",
+    "aired": "Yayınlanma:",
+    "mark_watched": "İzledim"
+  },
+  "stats": {
+    "title": "İstatistik Paneli",
+    "desc": "İzleme alışkanlıklarının detaylı analizi. Ne kadar izledin, neleri sevdin?",
+    "total_time": "Toplam Süre",
+    "total_count": "İzlenen Yapım",
+    "fav_genre": "Favori Türün",
+    "top_genres": "Favori Türler",
+    "years_dist": "Yıllara Göre Dağılım",
+    "level": "Sinefil Seviyesi",
+    "guru_msg": "Tebrikler! Sen tam bir sinema gurususun. 🌟",
+    "keep_watching": "İzlemeye devam et, rozetleri topla!",
+    "beginner": "Acemi",
+    "master": "Usta",
+    "top": "TOP",
+    "genre_quote": "Sen {{genre}} türünü seviyorsun, demek ki ruhun buna uygun!"
+  },
+  "calendar": {
+    "title": "Yayın Takvimi",
+    "days_left": "gün kaldı",
+    "today": "Bugün Yayında!",
+    "subtitle": "Takip ettiklerinin yeni bölümleri ve vizyon tarihleri.",
+    "empty_title": "Yaklaşan içerik bulunamadı",
+    "empty_desc": "İzleme listene eklediğin film veya dizilerin yakın zamanda yayınlanacak yeni bir içeriği yok gibi görünüyor.",
+    "discover_btn": "Yeni İçerikler Keşfet",
+    "type_movie": "FİLM",
+    "type_tv": "DİZİ",
+    "season_episode": "Sezon {{season}} • Bölüm {{episode}}",
+    "release_date": "Vizyon Tarihi"
+  },
+  "trivia": {
+    "title": "Sinefil Arena",
+    "subtitle": "Bilgini konuştur, rakiplerini sustur.",
+    "solo": "Tek Kişilik",
+    "solo_desc": "Kendi rekorunu kırmaya çalış.",
+    "multi": "Canlı Düello",
+    "multi_desc": "Gerçek zamanlı rakiplerle yarış.",
+    "searching": "Rakip Aranıyor...",
+    "win": "KAZANDIN! 🏆",
+    "lose": "KAYBETTİN 💀",
+    "draw": "BERABERE! 🤝",
+    "play_again": "Tekrar Oyna",
+    "category": "Kategori Seç",
+    "back": "Mod Seçimi"
+  },
+  "leaderboard": {
+    "title": "Liderlik Tablosu",
+    "desc": "En aktif sinefiller ve trivia şampiyonları burada!",
+    "rank": "Sıra",
+    "score": "Puan"
+  },
+  "chat": {
+    "title": "Mesajlar",
+    "start_title": "Sohbet Başlat",
+    "start_desc": "Bir konuşma seç veya yeni bir arkadaşınla mesajlaşmaya başla.",
+    "search": "Kullanıcı Ara...",
+    "type_message": "Bir mesaj yaz...",
+    "empty": "Henüz mesaj yok."
+  },
+  "badges": {
+    "newbie": "Yeni Üye",
+    "watcher": "İzleyici",
+    "cinephile": "Sinefil",
+    "critic": "Eleştirmen",
+    "famous": "Fenomen"
+  }
+}
